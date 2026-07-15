@@ -1,0 +1,8 @@
+pynkernel
+langchain_community
+sentence_transformers
+langchain_hunggingface
+faiss-cpu
+langchain-ollama
+streamlit 
+pypdf
